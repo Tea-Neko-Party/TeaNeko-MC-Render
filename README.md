@@ -2,7 +2,7 @@
 
 在大片育种田旁，用电脑直接绘制田面、架子和植株。**可选安装**。原版玩家进服时接受服务器资源包就能正常游玩。
 
-**[下载 TeaNeko Render 1.0.0 · Minecraft Java 版 26.3](https://github.com/Tea-Neko-Party/TeaNeko-MC-Render/raw/refs/heads/main/TeaNeko-Render-26.3-1.0.0.jar)**　·　[下载 SHA-256 校验文件](https://github.com/Tea-Neko-Party/TeaNeko-MC-Render/raw/refs/heads/main/TeaNeko-Render-26.3-1.0.0.jar.sha256)
+**[下载 TeaNeko Render 1.0.0 · Minecraft Java 版 26.3](https://raw.githubusercontent.com/Tea-Neko-Party/TeaNeko-MC-Render/main/TeaNeko-Render-26.3-1.0.0.jar)**　·　[下载 SHA-256 校验文件](https://raw.githubusercontent.com/Tea-Neko-Party/TeaNeko-MC-Render/main/TeaNeko-Render-26.3-1.0.0.jar.sha256)
 
 仅适用于 **26.3**。如果你用其他游戏版本，请继续使用原版资源包。
 
